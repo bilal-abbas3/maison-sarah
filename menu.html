@@ -15,43 +15,82 @@
 
   <body>
     <header>
-      <nav>
-        <a href="index.html">Home</a> | <a href="menu.html">Menu</a> |
-        <a href="order.html">Order</a>
-      </nav>
+      <div class="container header-bar">
+        <h2 class="brand">Maison Sarah</h2>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="order.html">Order</a>
+        </nav>
+      </div>
     </header>
 
     <main>
-      <h1>Our Menu</h1>
-      <p class="tagline">
-        Freshly baked every morning with traditional recipes.
-      </p>
+      <div class="container">
+        <h1>Our Menu</h1>
+        <p class="tagline">
+          Freshly baked every morning with traditional recipes.
+        </p>
 
-      <ul>
-        <li>
-          Bread
-          <ul>
-            <li>Baguette <span class="price">2.50€</span></li>
-            <li>Sourdough Bread <span class="price">3.80€</span></li>
-          </ul>
-        </li>
+        <ul>
+          <li>
+            Bread
+            <ul>
+              <li>Baguette <span class="price">2.50€</span></li>
+              <li>Sourdough Bread <span class="price">3.80€</span></li>
+            </ul>
+          </li>
 
-        <li>
-          Pastries
-          <ul>
-            <li>Croissant <span class="price">2.20€</span></li>
-            <li>Pain au Chocolat <span class="price">2.80€</span></li>
-          </ul>
-        </li>
+          <li>
+            Pastries
+            <ul>
+              <li>Croissant <span class="price">2.20€</span></li>
+              <li>Pain au Chocolat <span class="price">2.80€</span></li>
+            </ul>
+          </li>
 
-        <li>
-          Drinks
-          <ul>
-            <li>Coffee <span class="price">2.00€</span></li>
-            <li>Tea <span class="price">1.80€</span></li>
-          </ul>
-        </li>
-      </ul>
+          <li>
+            Drinks
+            <ul>
+              <li>Coffee <span class="price">2.00€</span></li>
+              <li>Tea <span class="price">1.80€</span></li>
+            </ul>
+          </li>
+        </ul>
+
+        <section>
+          <h2>Weekend Specials</h2>
+
+          <div class="card-row">
+            <article class="card">
+              <img
+                src="image/roll.jpg"
+                alt="Fresh cinnamon rolls displayed on a bakery tray."
+              />
+              <h3>Cinnamon Roll</h3>
+              <span class="price">3.50€</span>
+            </article>
+
+            <article class="card">
+              <img
+                src="image/tart.jpg"
+                alt="A fresh fruit tart with berries displayed in the bakery."
+              />
+              <h3>Fruit Tart</h3>
+              <span class="price">4.20€</span>
+            </article>
+
+            <article class="card">
+              <img
+                src="image/cake.jpg"
+                alt="A chocolate cake slice prepared with rich chocolate layers."
+              />
+              <h3>Chocolate Cake</h3>
+              <span class="price">4.50€</span>
+            </article>
+          </div>
+        </section>
+      </div>
     </main>
 
     <footer>
