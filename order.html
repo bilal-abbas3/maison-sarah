@@ -29,10 +29,95 @@
       <div class="container">
         <h1>Order from Maison Sarah</h1>
 
-        <p>
-          Our online pre-order form is coming soon. Please visit us in the
-          bakery until it is available.
-        </p>
+        <form>
+          <fieldset>
+            <legend>Who is picking up?</legend>
+
+            <label for="name">Name</label>
+            <input
+              class="field"
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your name"
+              required
+            />
+
+            <label for="email">Email</label>
+            <input
+              class="field"
+              type="email"
+              id="email"
+              name="email"
+              placeholder="your@email.com"
+              required
+            />
+          </fieldset>
+
+          <fieldset>
+            <legend>Pickup day</legend>
+
+            <div class="choice">
+              <input
+                type="radio"
+                id="saturday"
+                name="day"
+                value="Saturday"
+                checked
+              />
+              <label for="saturday">Saturday</label>
+            </div>
+
+            <div class="choice">
+              <input type="radio" id="friday" name="day" value="Friday" />
+              <label for="friday">Friday</label>
+            </div>
+
+            <label for="time">Pickup time</label>
+
+            <select class="field" id="time" name="time">
+              <option>09:00</option>
+              <option>11:00</option>
+              <option>13:00</option>
+              <option>15:00</option>
+            </select>
+          </fieldset>
+
+          <fieldset>
+            <legend>Your order</legend>
+
+            <div class="choice">
+              <input
+                type="checkbox"
+                id="croissant"
+                name="order"
+                value="Croissant"
+              />
+              <label for="croissant">Croissant</label>
+            </div>
+
+            <div class="choice">
+              <input
+                type="checkbox"
+                id="bread"
+                name="order"
+                value="Sourdough Bread"
+              />
+              <label for="bread">Sourdough Bread</label>
+            </div>
+
+            <label for="notes">Notes</label>
+
+            <textarea
+              class="field"
+              id="notes"
+              name="notes"
+              placeholder="Special requests..."
+            ></textarea>
+          </fieldset>
+
+          <button type="submit">Place Order</button>
+        </form>
       </div>
     </main>
 
