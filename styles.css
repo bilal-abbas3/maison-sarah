@@ -105,3 +105,75 @@ footer {
   color: #b22222;
   font-weight: bold;
 }
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 2rem 0;
+}
+
+th,
+td {
+  border: 1px solid #e3d9c9;
+  padding: 1rem;
+  text-align: left;
+}
+
+thead {
+  background-color: #3d2b1f;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f1e8dc;
+}
+
+fieldset {
+  margin-bottom: 2rem;
+  padding: 2rem;
+}
+
+legend {
+  font-family: "Playfair Display", serif;
+  color: #8b4513;
+  font-size: 2rem;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+}
+
+.field {
+  font-family: "Lato", Arial, sans-serif;
+  padding: 1rem;
+  border: 1px solid #aaa;
+  width: min(100%, 40rem);
+}
+
+.field:focus {
+  outline: 3px solid #f4c542;
+}
+
+.field:required {
+  border-left: 4px solid #b22222;
+}
+
+input {
+  accent-color: #8b4513;
+}
+
+.choice {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+button {
+  background-color: #3d2b1f;
+  color: white;
+  padding: 1rem 2rem;
+  border: none;
+  cursor: pointer;
+  font-size: 1.6rem;
+}
